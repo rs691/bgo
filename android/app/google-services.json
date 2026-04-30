@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499769363300",
+    "project_id": "play-firebase-2b29e",
+    "storage_bucket": "play-firebase-2b29e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499769363300:android:3ecacf8b00ca7223ca8871",
+        "android_client_info": {
+          "package_name": "com.bgo.play_firebase_harness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN7n_zD0pfKCNayErnrof5mj3sT3eQsIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
